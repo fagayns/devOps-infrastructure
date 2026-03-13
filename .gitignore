@@ -1,0 +1,3 @@
+echo -e "*.tfstate\n*.tfstate.backup\n.terraform/\n*.retry\n*.log\ndocker-compose.override.yml\n.vscode/\n.DS_Store" > infrastructure/.gitignore
+
+
